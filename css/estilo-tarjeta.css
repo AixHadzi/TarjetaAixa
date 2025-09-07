@@ -44,6 +44,7 @@ body.merlina-activa {
   border-radius: 16px;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
   padding: 16px;
+  padding-bottom: 60px;
   text-align: center;
   position: relative;
   z-index: 1;
@@ -92,13 +93,87 @@ body.merlina-activa .tarjeta {
   src: url('../fonts/WaltographUI.ttf') format('truetype');
 }
 
+
+
 .disney-font {
   font-family: 'Waltograph', cursive;
-  font-size: 20px;
-  color: #ff69b4;
-  text-shadow: 0 0 4px #ffc0cb;
+  font-size: 16px;
+  color: #ff9ecd; /* rosa pastel pero más vivo */
+  text-shadow: 
+     0 0 4px #fff,          /* halo blanco */
+     0 0 8px #ffb6c1,       /* resplandor pastel */
+     0 0 12px rgba(255, 182, 193, 0.6); /* luz más difusa */
   margin-bottom: 8px;
 }
+
+
+@keyframes brilloDorado {
+  0% { text-shadow: 0 0 8px rgba(255,215,0,0.4), 0 0 12px rgba(255,215,0,0.6); }
+  50% { text-shadow: 0 0 14px rgba(255,215,0,0.8), 0 0 24px rgba(255,215,0,1); }
+  100% { text-shadow: 0 0 8px rgba(255,215,0,0.4), 0 0 12px rgba(255,215,0,0.6); }
+}
+
+.nombre-disney {
+  font-family: 'Alex Brush', cursive;
+  font-size: 2.5rem;
+  color: gold;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+  margin: 0.5rem 0 1rem 0;
+  animation: brilloDorado 2.5s infinite ease-in-out;
+}
+
+
+.nombre-merlina {
+  font-family: 'UnifrakturCook', cursive;
+  font-size: 2.2rem;
+  color: #c41e3a;
+  text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 12px #600;
+  margin: 0.5rem 0 1.5rem 0;
+  text-align: center;
+}
+
+.icono-up {
+  width: 30px;
+  vertical-align: middle;
+  margin-left: 8px;
+}
+
+.ubicacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* Espacio entre la imagen y el texto */
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  margin-top: -20px;
+}
+
+
+.icono-up {
+  width: 40px;
+  height: auto;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0); }
+}
+
+.icono-up {
+  animation: flotar 3s infinite ease-in-out;
+}
+
+.info-disney  {
+  margin-bottom: -10px; 
+} 
+  
+.disney-font {
+  margin-top: 0.1rem;
+}
+
+
+
 
 .merlina-font {
   font-family: 'UnifrakturCook', cursive;
